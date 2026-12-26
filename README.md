@@ -1,4 +1,4 @@
-[![Isabelle Lafont, senior software engineer, Ruby on Rails. Web accessibility, AI agents. Visit my website.](.github/images/banniere.png)](https://isabellelafont.com)
+[![Isabelle Lafont, Software Engineer, Ruby on Rails. Web accessibility, AI agents. Visit my website.](.github/images/banniere.png)](https://isabellelafont.com)
 
 Hi, I'm Isabelle 👋
 
