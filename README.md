@@ -1,3 +1,5 @@
+[![Isabelle Lafont, développeuse senior Ruby on Rails. Accessibilité numérique, agents IA. Voir mon site.](.github/images/banniere.png)](https://isabellelafont.com)
+
 Hi, I'm Isabelle 👋
 
 Software engineer working primarily with Ruby on Rails.
